@@ -22,7 +22,7 @@
 - Listagem de inscrições
 - Logs de atividades
 
-## Eventos (em desenvolvimento)
+## Eventos
 - Adicionar eventos
 - Editar eventos
 - Buscar eventos
