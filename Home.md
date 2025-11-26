@@ -7,5 +7,4 @@ Bem-vindo à Wiki do projeto TP2! Aqui encontrarás toda a documentação sobre 
 - [Funcionalidades](Funcionalidades)
 - [Instalação](Instalacao)
 - [Módulos](Modulos)
-- [Comandos Git](Comandos-Git)
 - [Histórico de alterações](Historico-de-Alteracoes)
